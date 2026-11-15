@@ -1,0 +1,28 @@
+
+Fig. 1e, control: 15 dots in the figure, 15 values in sheet column N
+  figure dots (sorted): 12.4 14.4 14.5 16.4 17.3 18.1 18.1 18.6 18.9 19.0 19.3 21.4 23.5 24.1 25.2
+  column N (sorted):   12.43 14.43 14.52 16.45 17.26 18.10 18.15 18.58 18.97 19.00 19.30 21.43 23.49 24.08 25.27
+  figure - sheet, sorted pairs: -0.01 -0.03 -0.01 -0.02 -0.01 -0.02 -0.00 -0.02 -0.03 -0.03 -0.03 -0.02 -0.02 -0.01 -0.04
+  mean figure 18.74, mean sheet 18.76; sd figure 3.64, sd sheet 3.64
+
+Fig. 1e, Stx2 KD: 15 dots in the figure, 15 values in sheet column O
+  figure dots (sorted): 21.6 23.2 25.0 25.3 25.6 27.2 27.9 28.6 28.8 28.8 29.9 31.3 31.3 31.6 32.1
+  column O (sorted):   21.66 23.22 25.01 25.37 25.67 27.22 27.94 28.61 28.78 28.82 29.96 31.34 31.37 31.64 32.16
+  figure - sheet, sorted pairs: -0.02 -0.01 -0.04 -0.02 -0.02 -0.04 -0.01 -0.00 -0.02 -0.03 -0.04 -0.04 -0.03 -0.04 -0.03
+  mean figure 27.89, mean sheet 27.92; sd figure 3.20, sd sheet 3.20
+
+Fig. 1e: two-tailed unpaired t-test p = 5.8e-08 on the figure's dots, 5.8e-08 on the sheet columns N and O
+
+Fig. 1f, control: 13 dots in the figure, 13 values in sheet column P
+  figure dots (sorted): 57.2 59.7 65.3 67.7 69.3 71.5 74.2 76.6 77.5 85.3 87.0 90.9 95.6
+  column P (sorted):   60.26 62.78 68.37 70.87 72.44 74.55 77.32 79.64 80.58 88.28 89.99 93.97 98.67
+  figure - sheet, sorted pairs: -3.09 -3.09 -3.03 -3.13 -3.14 -3.09 -3.10 -3.01 -3.11 -3.01 -3.03 -3.05 -3.07
+  mean figure 75.21, mean sheet 78.29; sd figure 11.83, sd sheet 11.81
+
+Fig. 1f, Stx2 KD: 12 dots in the figure, 12 values in sheet column Q
+  figure dots (sorted): 74.8 86.6 88.6 91.9 94.6 94.9 96.1 97.7 106.7 107.2 107.5 113.3
+  column Q (sorted):   64.66 80.56 82.58 90.88 93.58 93.90 95.01 96.70 105.74 106.24 106.43 119.29
+  figure - sheet, sorted pairs: +10.15 +6.04 +6.06 +0.98 +1.04 +0.96 +1.05 +1.04 +1.01 +0.99 +1.04 -5.99
+  mean figure 96.66, mean sheet 94.63; sd figure 10.80, sd sheet 14.36
+
+Fig. 1f: two-tailed unpaired t-test p = 9.3e-05 on the figure's dots, 0.0048 on the sheet columns P and Q

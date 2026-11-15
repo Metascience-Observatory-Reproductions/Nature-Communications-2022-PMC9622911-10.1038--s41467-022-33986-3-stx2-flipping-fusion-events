@@ -1,0 +1,25 @@
+column,sheet_row,published,generated,diff,note
+Q,11,106.43,106.42457650045964,5.42e-03,recipe value (a + b*z)
+P,11,98.67,58.67412607659051,4.00e+01,recipe value (a + b*z)
+D,6,0.69,1.1418597551082794,-4.52e-01,recipe value (a + b*z)
+D,7,0.51,-0.29059640135127773,8.01e-01,recipe value (a + b*z)
+D,10,0.42,0.04230909629315316,3.78e-01,recipe value (a + b*z)
+D,15,0.28,0.02753957094521814,2.52e-01,recipe value (a + b*z)
+D,16,0.62,1.5622232132161493,-9.42e-01,recipe value (a + b*z)
+D,17,0.39,0.7538914787311366,-3.64e-01,recipe value (a + b*z)
+D,22,0.42,1.021394162724913,-6.01e-01,recipe value (a + b*z)
+F,7,0.22,0.5193397727826059,-2.99e-01,recipe value (a + b*z)
+I,6,0.45,0.3250590347346071,1.25e-01,recipe value (a + b*z)
+I,7,0.48,0.36027474047963376,1.20e-01,recipe value (a + b*z)
+K,7,0.27,0.6647636926832929,-3.95e-01,recipe value (a + b*z)
+E,7,0.66,,,no integer base fits
+E,15,0.5,,,no integer base fits
+E,17,0.22,,,no integer base fits
+E,19,0.2,,,no integer base fits
+E,20,1.01,,,no integer base fits
+E,21,0.98,,,no integer base fits
+E,22,0.28,,,no integer base fits
+H,12,10.14,10.145792186992091,-5.79e-03,integer base + b*z
+H,15,3.59,3.597767021825228,-7.77e-03,integer base + b*z
+H,17,3.41,3.4175440825363412,-7.54e-03,integer base + b*z
+J,7,1.09,,,no integer base fits
