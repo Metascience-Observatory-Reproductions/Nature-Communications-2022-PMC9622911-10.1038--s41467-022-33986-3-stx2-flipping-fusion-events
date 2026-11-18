@@ -11,6 +11,10 @@
 
 Fei Kang, Li Xie, Tairan Qin, Yifan Miao, Youhou Kang, Toshimasa Takahashi, Tao Liang, Huanli Xie, Herbert Y. Gaisano. "Plasma membrane flipping of Syntaxin-2 regulates its inhibitory action on insulin granule exocytosis." *Nature Communications* 13, 6512 (2022). DOI: [10.1038/s41467-022-33986-3](https://doi.org/10.1038/s41467-022-33986-3); Europe PMC: [PMC9622911](https://europepmc.org/article/PMC/PMC9622911).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Sheet "Fig.1" of the Source Data workbook (`41467_2022_33986_MOESM4_ESM.xlsx`, cell A1: "Figure 1 Stx2 deletion increases exocytosis of predocked and newcomer granules in human β-cells") has a time-course block (rows 6–22, one row per minute from −1 to 15) with average and SEM columns for control (C–F) and Stx2 KD (H–K) cells, a per-cell summary block (N–Q, rows 6–20) and two long single-granule diffusion columns (S, T).
@@ -211,7 +215,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by a grant from the Canadian Institute of Health Research (CIHR PJT-159741) to H.Y.G. Some of the equipment used in this study was supported by the 3D (Diet, Digestive tract and Disease) Centre funded by the Canadian Foundation for Innovation and Ontario Research Fund, project number 19442."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
